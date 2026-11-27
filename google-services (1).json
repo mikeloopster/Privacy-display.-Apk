@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "242590664784",
+    "project_id": "privacy-display-0r",
+    "storage_bucket": "privacy-display-0r.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:242590664784:android:089c3df6090cfd33e1a955",
+        "android_client_info": {
+          "package_name": "com.aistudio.privacydisplay.k8m3x"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7ikIrr2YQY_pLFtJFilYn8oJxbcEIePM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
