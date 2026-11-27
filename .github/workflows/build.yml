@@ -19,8 +19,13 @@ jobs:
         with:
           gradle-version: 9.3.1
       - name: Build debug APK
-        run: gradle assembleDebug --no-daemon
+        run: gradle assembleDebug --no-daemon --stacktrace
+      - name: Show build outputs
+        run: |
+          ls -R app/build/outputs || echo "no outputs folder"
+          find . -name "*.apk"
       - uses: actions/upload-artifact@v4
         with:
           name: privacy-display-apk
-          path: app/build/outp Send me uts/apk/debug/*.apk Tower
+          path: '**/*.apk'
+          if-no-files-found: error
