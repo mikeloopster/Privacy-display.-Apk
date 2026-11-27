@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Sleek S26 rectangular frame -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M7,2h10c1.1,0 2,0.9 2,2v16c0,1.1 -0.9,2 -2,2H7c-1.1,0 -2,-0.9 -2,-2V4c0,-1.1 0.9,-2 2,-2zM7,4v16h10V4H7z" />
+    <!-- Diagonal S26 privacy louver stripes inside screen -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M8.5,8.5 L12.5,5.5 L13.8,5.5 L8.5,9.5 Z M8.5,12.5 L15.5,7.2 L15.5,8.5 L8.5,13.8 Z M8.5,16.5 L15.5,11.2 L15.5,12.5 L8.5,17.8 Z M11.5,18.5 L15.5,15.5 L15.5,16.8 L12.8,18.5 Z" />
+</vector>

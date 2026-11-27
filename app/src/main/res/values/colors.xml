@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ice_blue_bg">#DCEFFD</color>
+    <color name="sky_blue_primary">#0284C7</color>
+    <color name="luminous_cyan">#38BDF8</color>
+    <color name="snow_white">#F7FBFF</color>
+    <color name="deep_navy">#0B1F3A</color>
+</resources>

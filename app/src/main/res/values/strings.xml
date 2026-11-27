@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Privacy Display</string>
+    <string name="athena_credit">Production of Athena by Evanson Marechu</string>
+    <string name="athena_brand">Production of Athena</string>
+    <string name="athena_author">by Evanson Marechu</string>
+    <string name="notification_channel_name">Privacy Display Guard</string>
+    <string name="notification_channel_desc">Monitors device tilt to apply the S26 privacy screen filter in the background.</string>
+    <string name="tile_label">Privacy Display</string>
+</resources>

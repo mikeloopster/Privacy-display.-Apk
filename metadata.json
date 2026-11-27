@@ -1,0 +1,6 @@
+{
+  "name": "Privacy Display",
+  "description": "Tilt-activated Galaxy S26 style screen privacy shield. Production of Athena by Evanson Marechu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
